@@ -1,0 +1,919 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260402111819KJIVG4</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260402111819GVNZJ2</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>El tesoro musical: una aventura entre música y matemáticas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Rosa Pérez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Una situación de aprendizaje gamificada en la que el alumnado, convertido en tripulación pirata, supera retos musicales y matemáticos para encontrar un tesoro. A través del trabajo cooperativo, la creatividad y la exploración, se promueve un aprendizaje activo, significativo e inclusivo.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775121223012</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnh9cdnz-tu4o8ujhc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Situación de aprendizaje</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Situación de aprendizaje</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Situación de aprendizaje</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnh9cdnz-tu4o8ujhc</odePageId>
+      <odeBlockId>block-1775069465924-wliuh8all</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnh9cdnz-tu4o8ujhc</odePageId>
+          <odeBlockId>block-1775069465924-wliuh8all</odeBlockId>
+          <odeIdeviceId>idevice-1775069465921-uqt5nule4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>🏴‍☠️ Descripción de la situación de aprendizaje</strong><br />Esta situación de aprendizaje está dirigida al alumnado de 3º de Educación Primaria, integrando el área de Educación Artística (Música) y Matemáticas.</p>
+<p>Se desarrolla a través de una narrativa gamificada en la que el alumnado, organizado en equipos cooperativos, debe superar diferentes retos para encontrar un tesoro.</p>
+<p><strong>🏫 Contexto</strong><br />El contexto educativo corresponde a un entorno rural cercano a un núcleo urbano, donde el alumnado procede de localidades dispersas. El grupo está formado por alumnado de 3º de Educación Primaria (7-8 años) con características heterogéneas.</p>
+<p>Se incluyen estudiantes con necesidades específicas de apoyo educativo, como dificultades en funciones ejecutivas, TDAH y TEA de alto funcionamiento, lo que requiere la aplicación de metodologías inclusivas y adaptadas.</p>
+<p>El grupo presenta una actitud positiva hacia el aprendizaje, con interés por las tecnologías y buena disposición hacia el trabajo cooperativo. El clima de aula es favorable y se basa en valores de inclusión y respeto.</p>
+<p>👥 Agrupamientos y organización</p>
+<p>Grupos cooperativos heterogéneos<br />Trabajo individual<br />Actividades en gran grupo<br /><strong>🏫 Espacios</strong></p>
+<p>Aula de música<br />Espacios exteriores<br />⏱️ Temporalización</p>
+<p>5 sesiones de 55 minutos</p>
+<p><strong>🎯 Productos finales</strong></p>
+<p>Creación de una canción para flauta<br />Elaboración de una infografía interactiva<br />Grabación de un vídeo o audio (podcast)<br /><strong>💻 Herramientas</strong></p>
+<p>eXeLearning<br />Canva<br />Tabletas<br />PDI<br />Grabación de vídeo/audio</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775069465921-uqt5nule4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>🏴‍☠️ Descripción de la situación de aprendizaje</strong><br />Esta situación de aprendizaje está dirigida al alumnado de 3º de Educación Primaria, integrando el área de Educación Artística (Música) y Matemáticas.</p>\n<p>Se desarrolla a través de una narrativa gamificada en la que el alumnado, organizado en equipos cooperativos, debe superar diferentes retos para encontrar un tesoro.</p>\n<p><strong>🏫 Contexto</strong><br />El contexto educativo corresponde a un entorno rural cercano a un núcleo urbano, donde el alumnado procede de localidades dispersas. El grupo está formado por alumnado de 3º de Educación Primaria (7-8 años) con características heterogéneas.</p>\n<p>Se incluyen estudiantes con necesidades específicas de apoyo educativo, como dificultades en funciones ejecutivas, TDAH y TEA de alto funcionamiento, lo que requiere la aplicación de metodologías inclusivas y adaptadas.</p>\n<p>El grupo presenta una actitud positiva hacia el aprendizaje, con interés por las tecnologías y buena disposición hacia el trabajo cooperativo. El clima de aula es favorable y se basa en valores de inclusión y respeto.</p>\n<p>👥 Agrupamientos y organización</p>\n<p>Grupos cooperativos heterogéneos<br />Trabajo individual<br />Actividades en gran grupo<br /><strong>🏫 Espacios</strong></p>\n<p>Aula de música<br />Espacios exteriores<br />⏱️ Temporalización</p>\n<p>5 sesiones de 55 minutos</p>\n<p><strong>🎯 Productos finales</strong></p>\n<p>Creación de una canción para flauta<br />Elaboración de una infografía interactiva<br />Grabación de un vídeo o audio (podcast)<br /><strong>💻 Herramientas</strong></p>\n<p>eXeLearning<br />Canva<br />Tabletas<br />PDI<br />Grabación de vídeo/audio</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnh9cdo4-dcfbio9pq</odePageId>
+  <odeParentPageId>page-mnh9cdnz-tu4o8ujhc</odeParentPageId>
+  <pageName>Intención educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnh9cdo4-dcfbio9pq</odePageId>
+      <odeBlockId>block-1775119138176-1bkgs3xxl</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnh9cdo4-dcfbio9pq</odePageId>
+          <odeBlockId>block-1775119138176-1bkgs3xxl</odeBlockId>
+          <odeIdeviceId>idevice-1775119138173-bham60vo5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>🎯 Intención educativa</strong></p>
+<p>La presente situación de aprendizaje tiene como finalidad integrar contenidos musicales y matemáticos en un contexto lúdico e inclusivo, favoreciendo la participación activa del alumnado.</p>
+<p>A través de una narrativa gamificada basada en una aventura pirata, se promueve la implicación, la curiosidad y la conexión emocional con el aprendizaje.</p>
+<p>Se pretende:</p>
+<p>Desarrollar el pensamiento lógico mediante la resolución de retos<br />Fomentar la expresión musical a través de la interpretación y la creación<br />Potenciar el trabajo cooperativo y la responsabilidad individual<br />Favorecer procesos cognitivos como la atención, la memoria y la secuenciación<br />Asimismo, se atiende a la diversidad del alumnado, promoviendo un entorno de aprendizaje accesible, participativo y respetuoso.</p>
+<p> <br /><strong>🌍 Relación con los ODS y retos del siglo XXI</strong><br />Esta situación de aprendizaje se alinea con los marcos educativos actuales, contribuyendo a:</p>
+<p>ODS 4: Educación de calidad, promoviendo la inclusión y la equidad<br />ODS 14: Vida submarina, a través de la temática y sensibilización ambiental<br />Además, responde a los retos del siglo XXI al situar al alumnado en contextos de aprendizaje donde debe colaborar, tomar decisiones y enfrentarse a situaciones problematizadas, favoreciendo así el desarrollo de competencias clave en contextos reales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775119138173-bham60vo5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>🎯 Intención educativa</strong></p>\n<p>La presente situación de aprendizaje tiene como finalidad integrar contenidos musicales y matemáticos en un contexto lúdico e inclusivo, favoreciendo la participación activa del alumnado.</p>\n<p>A través de una narrativa gamificada basada en una aventura pirata, se promueve la implicación, la curiosidad y la conexión emocional con el aprendizaje.</p>\n<p>Se pretende:</p>\n<p>Desarrollar el pensamiento lógico mediante la resolución de retos<br />Fomentar la expresión musical a través de la interpretación y la creación<br />Potenciar el trabajo cooperativo y la responsabilidad individual<br />Favorecer procesos cognitivos como la atención, la memoria y la secuenciación<br />Asimismo, se atiende a la diversidad del alumnado, promoviendo un entorno de aprendizaje accesible, participativo y respetuoso.</p>\n<p> <br /><strong>🌍 Relación con los ODS y retos del siglo XXI</strong><br />Esta situación de aprendizaje se alinea con los marcos educativos actuales, contribuyendo a:</p>\n<p>ODS 4: Educación de calidad, promoviendo la inclusión y la equidad<br />ODS 14: Vida submarina, a través de la temática y sensibilización ambiental<br />Además, responde a los retos del siglo XXI al situar al alumnado en contextos de aprendizaje donde debe colaborar, tomar decisiones y enfrentarse a situaciones problematizadas, favoreciendo así el desarrollo de competencias clave en contextos reales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnh9cdo5-fp65p69j0</odePageId>
+  <odeParentPageId>page-mnh9cdnz-tu4o8ujhc</odeParentPageId>
+  <pageName>Atención a la diversidad</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atención a la diversidad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atención a la diversidad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnh9cdo5-fp65p69j0</odePageId>
+      <odeBlockId>block-1775119362124-wq09el4yo</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnh9cdo5-fp65p69j0</odePageId>
+          <odeBlockId>block-1775119362124-wq09el4yo</odeBlockId>
+          <odeIdeviceId>idevice-1775119362123-j7pd2rh7u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>🧩 Atención a la diversidad: Diseño Universal para el Aprendizaje (DUA)</strong><br />La presente situación de aprendizaje se diseña desde un enfoque inclusivo basado en el Diseño Universal para el Aprendizaje (DUA), con el objetivo de garantizar el acceso, la participación y el progreso de todo el alumnado.</p>
+<p>El grupo presenta diversidad de perfiles, incluyendo alumnado con dificultades en funciones ejecutivas, TDA y TEA de alto funcionamiento, por lo que se incorporan medidas que favorecen la accesibilidad cognitiva, emocional y sensorial.</p>
+<p> <br />🔹<span style="text-decoration: underline;"> Principio I: implicación (¿por qué aprender?)</span><br />Uso de narrativa gamificada para aumentar la motivación<br />Presentación clara de objetivos y metas<br />Refuerzos positivos (insignias, recompensas)<br />Autoevaluación y coevaluación<br />Actividades variadas y significativas<br /> <br />🔹<span style="text-decoration: underline;"> Principio II: representación (¿qué aprender?)</span><br />Apoyos visuales (mapas, esquemas, pictogramas)<br />Combinación de explicaciones orales y recursos manipulativos<br />Materiales graduados en dificultad<br />Uso de recursos digitales<br />Clarificación de instrucciones y vocabulario<br /> <br />🔹 <span style="text-decoration: underline;">Principio III: acción y expresión (¿cómo aprender?)</span><br />Diferentes formas de expresión (oral, escrita, corporal y musical)<br />Actividades manipulativas y prácticas<br />Uso de rutinas de reflexión (tickets de salida, diario de a bordo)<br />Modelado progresivo<br />Flexibilidad en la realización de tareas<br /> <br />🔹 <span style="text-decoration: underline;">Medidas específicas de apoyo</span><br />Adaptación de tiempos y ritmos de trabajo<br />Anticipación de actividades y uso de rutinas estructuradas<br />Fragmentación de tareas y apoyo visual<br />Agrupamientos cooperativos heterogéneos<br />Acompañamiento y seguimiento continuo del docente<br /> <br />En conjunto, estas medidas permiten dar respuesta a la diversidad del aula, favoreciendo un aprendizaje inclusivo en el que todo el alumnado puede participar y progresar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775119362123-j7pd2rh7u","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>🧩 Atención a la diversidad: Diseño Universal para el Aprendizaje (DUA)</strong><br />La presente situación de aprendizaje se diseña desde un enfoque inclusivo basado en el Diseño Universal para el Aprendizaje (DUA), con el objetivo de garantizar el acceso, la participación y el progreso de todo el alumnado.</p>\n<p>El grupo presenta diversidad de perfiles, incluyendo alumnado con dificultades en funciones ejecutivas, TDA y TEA de alto funcionamiento, por lo que se incorporan medidas que favorecen la accesibilidad cognitiva, emocional y sensorial.</p>\n<p> <br />🔹<span style=\"text-decoration: underline;\"> Principio I: implicación (¿por qué aprender?)</span><br />Uso de narrativa gamificada para aumentar la motivación<br />Presentación clara de objetivos y metas<br />Refuerzos positivos (insignias, recompensas)<br />Autoevaluación y coevaluación<br />Actividades variadas y significativas<br /> <br />🔹<span style=\"text-decoration: underline;\"> Principio II: representación (¿qué aprender?)</span><br />Apoyos visuales (mapas, esquemas, pictogramas)<br />Combinación de explicaciones orales y recursos manipulativos<br />Materiales graduados en dificultad<br />Uso de recursos digitales<br />Clarificación de instrucciones y vocabulario<br /> <br />🔹 <span style=\"text-decoration: underline;\">Principio III: acción y expresión (¿cómo aprender?)</span><br />Diferentes formas de expresión (oral, escrita, corporal y musical)<br />Actividades manipulativas y prácticas<br />Uso de rutinas de reflexión (tickets de salida, diario de a bordo)<br />Modelado progresivo<br />Flexibilidad en la realización de tareas<br /> <br />🔹 <span style=\"text-decoration: underline;\">Medidas específicas de apoyo</span><br />Adaptación de tiempos y ritmos de trabajo<br />Anticipación de actividades y uso de rutinas estructuradas<br />Fragmentación de tareas y apoyo visual<br />Agrupamientos cooperativos heterogéneos<br />Acompañamiento y seguimiento continuo del docente<br /> <br />En conjunto, estas medidas permiten dar respuesta a la diversidad del aula, favoreciendo un aprendizaje inclusivo en el que todo el alumnado puede participar y progresar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnh9cdo6-vmibcpq4a</odePageId>
+  <odeParentPageId>page-mnh9cdnz-tu4o8ujhc</odeParentPageId>
+  <pageName>Elementos curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnh9cdo6-vmibcpq4a</odePageId>
+      <odeBlockId>block-1775119486528-nxgdc4qou</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnh9cdo6-vmibcpq4a</odePageId>
+          <odeBlockId>block-1775119486528-nxgdc4qou</odeBlockId>
+          <odeIdeviceId>idevice-1775119486526-qk3ggpmjf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h2><strong>📚 Elementos curriculares</strong></h2>
+<p>En esta situación de aprendizaje se trabajan diversas competencias específicas del área de Matemáticas en conexión con Educación Artística (Música), mediante tareas integradas que favorecen el desarrollo competencial del alumnado.</p>
+<p><strong>🔹 Competencias clave</strong><br />La situación de aprendizaje contribuye al desarrollo de las siguientes competencias clave:</p>
+<p>STEM: desarrollo del pensamiento lógico y resolución de problemas<br />CCL: comprensión y expresión oral<br />CD: uso de herramientas digitales<br />CPSAA: autonomía, autorregulación y trabajo en equipo<br />CC: convivencia y respeto<br />CE: iniciativa y creatividad<br />CCEC: expresión artística y musical</p>
+<p> <br /><strong>🔹Competencias específicas, criterios de evaluación y descriptores operativos</strong></p>
+<p><span style="text-decoration: underline;">Competencia específica 1</span>: Resolución de problemas</p>
+<ul>
+<li>Criterios: Interpretar problemas de forma verbal o gráfica<br />               Representar situaciones para facilitar su resolución</li>
+<li>Descriptores: STEM1, STEM2, STEM4, CD1, CD2, CPSAA5, CE1, CE3, CCEC4</li>
+</ul>
+<p><span style="text-decoration: underline;">Competencia específica 2</span>: Pensamiento lógico</p>
+<ul>
+<li>Criterios: Comparar y seleccionar estrategias<br />               Obtener soluciones adecuadas</li>
+<li>Descriptores: STEM1, STEM2, CPSAA4, CPSAA5, CE3</li>
+</ul>
+<p> <br /><span style="text-decoration: underline;">Competencia específica 3</span>: Relaciones y patrones</p>
+<ul>
+<li>Criterios: Identificar patrones<br />               Formular conjeturas</li>
+<li>Descriptores: CCL1, STEM1, STEM2, CD1, CD3, CD5, CE3</li>
+</ul>
+<p> <span style="text-decoration: underline;">Competencia específica 4: </span>Secuenciación</p>
+<ul>
+<li>Criterios: Aplicar instrucciones paso a paso</li>
+<li>Descriptores: STEM1, STEM2, STEM3, CD1, CD3, CD5, CE3</li>
+</ul>
+<p><span style="text-decoration: underline;">Competencia específica 5: </span>Matemáticas en la vida real</p>
+<ul>
+<li>Criterios: Identificar conexiones<br />               Interpretar situaciones cotidianas</li>
+<li>Descriptores: STEM1, STEM3, CD3, CD5, CC4, CCEC1</li>
+</ul>
+<p><span style="text-decoration: underline;">Competencia específica 6</span>: Lenguaje matemático</p>
+<ul>
+<li>Criterios: Usar vocabulario adecuado<br />               Explicar procedimientos<br />Descriptores: CCL1, CCL3, STEM2, STEM4, CD1, CD5, CE3, CCEC4</li>
+</ul>
+<p><span style="text-decoration: underline;">Competencia específica 7</span>: Trabajo cooperativo</p>
+<ul>
+<li>Criterios: Participar activamente<br />               Asumir responsabilidades</li>
+<li>Descriptores: STEM5, CPSAA1, CPSAA4, CPSAA5, CE2, CE3</li>
+</ul>
+<p><span style="text-decoration: underline;">Competencia específica 8:</span> Competencia social</p>
+<ul>
+<li>Criterios: Respetar la diversidad<br />               Colaborar en equipo</li>
+<li>Descriptores: CCL5, CP3, STEM3, CPSAA1, CPSAA3, CC2, CC3</li>
+</ul>
+<p><strong>📚 Saberes básicos</strong><br />De acuerdo con el Decreto 57/2022, los saberes básicos constituyen los contenidos esenciales que el alumnado debe movilizar para el desarrollo de las competencias específicas. Integran conocimientos, destrezas y actitudes, y orientan la planificación, el diseño de actividades y la evaluación del aprendizaje.</p>
+<p>En la presente situación de aprendizaje se han seleccionado saberes básicos del área de Matemáticas, en conexión interdisciplinar con el área de Educación Artística (Música), organizados en los siguientes bloques:</p>
+<p> <br />🔹 <span style="text-decoration: underline;">Sentido numérico</span><br />Estrategias de conteo y estimación<br />Representación y descomposición de números<br />Uso de operaciones básicas<br />Comprensión del sistema de numeración<br /> <br />🔹 <span style="text-decoration: underline;">Sentido de la medida</span><br />Uso de unidades de medida<br />Estimación y comparación de magnitudes<br />Medición del tiempo en actividades musicales<br /> <br />🔹 <span style="text-decoration: underline;">Sentido espacial</span><br />Uso de coordenadas y mapas<br />Representación de recorridos<br />Uso de puntos cardinales<br />Relación entre espacio y música<br /> <br />🔹 <span style="text-decoration: underline;">Sentido algebraico</span><br />Identificación de patrones<br />Secuencias y algoritmos simples<br />Pensamiento computacional<br /> <br />🔹 <span style="text-decoration: underline;">Sentido estocástico</span><br />Organización de datos<br />Interpretación de resultados<br /> <br />🔹 <span style="text-decoration: underline;">Sentido socioafectivo</span><br />Trabajo cooperativo<br />Respeto a la diversidad<br />Gestión emocional<br />Toma de decisiones<br /> <br />🎵 <span style="text-decoration: underline;">Saberes musicales </span><br />Elementos básicos del lenguaje musical <br />Lectura e interpretación en pentagrama<br />Interpretación vocal, corporal e instrumental<br />Escucha activa y discriminación sonora<br />Creación musical sencilla <br />Valoración de la música como medio de expresión</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775119486526-qk3ggpmjf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2><strong>📚 Elementos curriculares</strong></h2>\n<p>En esta situación de aprendizaje se trabajan diversas competencias específicas del área de Matemáticas en conexión con Educación Artística (Música), mediante tareas integradas que favorecen el desarrollo competencial del alumnado.</p>\n<p><strong>🔹 Competencias clave</strong><br />La situación de aprendizaje contribuye al desarrollo de las siguientes competencias clave:</p>\n<p>STEM: desarrollo del pensamiento lógico y resolución de problemas<br />CCL: comprensión y expresión oral<br />CD: uso de herramientas digitales<br />CPSAA: autonomía, autorregulación y trabajo en equipo<br />CC: convivencia y respeto<br />CE: iniciativa y creatividad<br />CCEC: expresión artística y musical</p>\n<p> <br /><strong>🔹Competencias específicas, criterios de evaluación y descriptores operativos</strong></p>\n<p><span style=\"text-decoration: underline;\">Competencia específica 1</span>: Resolución de problemas</p>\n<ul>\n<li>Criterios: Interpretar problemas de forma verbal o gráfica<br />               Representar situaciones para facilitar su resolución</li>\n<li>Descriptores: STEM1, STEM2, STEM4, CD1, CD2, CPSAA5, CE1, CE3, CCEC4</li>\n</ul>\n<p><span style=\"text-decoration: underline;\">Competencia específica 2</span>: Pensamiento lógico</p>\n<ul>\n<li>Criterios: Comparar y seleccionar estrategias<br />               Obtener soluciones adecuadas</li>\n<li>Descriptores: STEM1, STEM2, CPSAA4, CPSAA5, CE3</li>\n</ul>\n<p> <br /><span style=\"text-decoration: underline;\">Competencia específica 3</span>: Relaciones y patrones</p>\n<ul>\n<li>Criterios: Identificar patrones<br />               Formular conjeturas</li>\n<li>Descriptores: CCL1, STEM1, STEM2, CD1, CD3, CD5, CE3</li>\n</ul>\n<p> <span style=\"text-decoration: underline;\">Competencia específica 4: </span>Secuenciación</p>\n<ul>\n<li>Criterios: Aplicar instrucciones paso a paso</li>\n<li>Descriptores: STEM1, STEM2, STEM3, CD1, CD3, CD5, CE3</li>\n</ul>\n<p><span style=\"text-decoration: underline;\">Competencia específica 5: </span>Matemáticas en la vida real</p>\n<ul>\n<li>Criterios: Identificar conexiones<br />               Interpretar situaciones cotidianas</li>\n<li>Descriptores: STEM1, STEM3, CD3, CD5, CC4, CCEC1</li>\n</ul>\n<p><span style=\"text-decoration: underline;\">Competencia específica 6</span>: Lenguaje matemático</p>\n<ul>\n<li>Criterios: Usar vocabulario adecuado<br />               Explicar procedimientos<br />Descriptores: CCL1, CCL3, STEM2, STEM4, CD1, CD5, CE3, CCEC4</li>\n</ul>\n<p><span style=\"text-decoration: underline;\">Competencia específica 7</span>: Trabajo cooperativo</p>\n<ul>\n<li>Criterios: Participar activamente<br />               Asumir responsabilidades</li>\n<li>Descriptores: STEM5, CPSAA1, CPSAA4, CPSAA5, CE2, CE3</li>\n</ul>\n<p><span style=\"text-decoration: underline;\">Competencia específica 8:</span> Competencia social</p>\n<ul>\n<li>Criterios: Respetar la diversidad<br />               Colaborar en equipo</li>\n<li>Descriptores: CCL5, CP3, STEM3, CPSAA1, CPSAA3, CC2, CC3</li>\n</ul>\n<p><strong>📚 Saberes básicos</strong><br />De acuerdo con el Decreto 57/2022, los saberes básicos constituyen los contenidos esenciales que el alumnado debe movilizar para el desarrollo de las competencias específicas. Integran conocimientos, destrezas y actitudes, y orientan la planificación, el diseño de actividades y la evaluación del aprendizaje.</p>\n<p>En la presente situación de aprendizaje se han seleccionado saberes básicos del área de Matemáticas, en conexión interdisciplinar con el área de Educación Artística (Música), organizados en los siguientes bloques:</p>\n<p> <br />🔹 <span style=\"text-decoration: underline;\">Sentido numérico</span><br />Estrategias de conteo y estimación<br />Representación y descomposición de números<br />Uso de operaciones básicas<br />Comprensión del sistema de numeración<br /> <br />🔹 <span style=\"text-decoration: underline;\">Sentido de la medida</span><br />Uso de unidades de medida<br />Estimación y comparación de magnitudes<br />Medición del tiempo en actividades musicales<br /> <br />🔹 <span style=\"text-decoration: underline;\">Sentido espacial</span><br />Uso de coordenadas y mapas<br />Representación de recorridos<br />Uso de puntos cardinales<br />Relación entre espacio y música<br /> <br />🔹 <span style=\"text-decoration: underline;\">Sentido algebraico</span><br />Identificación de patrones<br />Secuencias y algoritmos simples<br />Pensamiento computacional<br /> <br />🔹 <span style=\"text-decoration: underline;\">Sentido estocástico</span><br />Organización de datos<br />Interpretación de resultados<br /> <br />🔹 <span style=\"text-decoration: underline;\">Sentido socioafectivo</span><br />Trabajo cooperativo<br />Respeto a la diversidad<br />Gestión emocional<br />Toma de decisiones<br /> <br />🎵 <span style=\"text-decoration: underline;\">Saberes musicales </span><br />Elementos básicos del lenguaje musical <br />Lectura e interpretación en pentagrama<br />Interpretación vocal, corporal e instrumental<br />Escucha activa y discriminación sonora<br />Creación musical sencilla <br />Valoración de la música como medio de expresión</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnh9cdo7-b5u4ybnqq</odePageId>
+  <odeParentPageId>page-mnh9cdnz-tu4o8ujhc</odeParentPageId>
+  <pageName>Metodologías activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnh9cdo7-b5u4ybnqq</odePageId>
+      <odeBlockId>block-1775120302553-oqv4wucpv</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnh9cdo7-b5u4ybnqq</odePageId>
+          <odeBlockId>block-1775120302553-oqv4wucpv</odeBlockId>
+          <odeIdeviceId>idevice-1775120302551-1hbq0aoi4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>🧠 Metodología</h3>
+<p><br />La presente situación de aprendizaje se fundamenta en un enfoque activo, competencial e inclusivo, en el que el alumnado se convierte en protagonista de su propio aprendizaje.</p>
+<p>Se combinan aportaciones de la neuroeducación y el constructivismo, favoreciendo experiencias significativas, motivadoras y contextualizadas.</p>
+<p>La propuesta integra contenidos musicales y matemáticos mediante una narrativa gamificada basada en una aventura pirata, que actúa como hilo conductor de las sesiones, favoreciendo la implicación emocional, la atención sostenida y la conexión entre aprendizajes.</p>
+<p> <br />🔹<span style="text-decoration: underline;"> </span><strong>Enfoque metodológico</strong><br />Se promueve un aprendizaje activo y constructivo en el que el alumnado:</p>
+<p>Explora, experimenta y reflexiona<br />Relaciona conocimientos previos con nuevos aprendizajes<br />Resuelve retos contextualizados<br />🎵 La música se utiliza como herramienta para desarrollar:</p>
+<p>Memoria<br />Atención<br />Secuenciación<br />Razonamiento lógico<br /> <br />🔹<span style="text-decoration: underline;"> </span><strong>Metodologías activas</strong><br />🎮 <span style="text-decoration: underline;">Gamificación</span><br />La intervención se estructura en retos, recompensas, insignias y progresión dentro de una narrativa, aumentando la motivación y el compromiso.</p>
+<p>🎲<span style="text-decoration: underline;"> Aprendizaje basado en el juego (ABJ)</span><br />Se utilizan dinámicas lúdicas que integran ritmo, movimiento y resolución de problemas.</p>
+<p>👥 <span style="text-decoration: underline;">Aprendizaje cooperativo</span><br />El alumnado trabaja en grupos heterogéneos con roles asignados, favoreciendo la interdependencia positiva y la responsabilidad individual.</p>
+<p> <br />🔹 <span style="text-decoration: underline;">Estrategias didácticas</span><br />Uso de preguntas clave para favorecer la reflexión<br />Repetición guiada para consolidar aprendizajes<br />Modelado progresivo (ejemplo → práctica guiada → práctica autónoma)<br />Uso de recursos digitales para fomentar la interacción<br /> <br />🔹 <strong>Organización</strong><br />👥 <span style="text-decoration: underline;">Agrupamientos</span></p>
+<p>Trabajo individual<br />Pequeño grupo (cooperativo)<br />Gran grupo</p>
+<p><br />🏫<span style="text-decoration: underline;"> Espacios</span></p>
+<p>Zona de trabajo cooperativo<br />Espacio individual<br />Zona de movimiento</p>
+<p><br />🧰<span style="text-decoration: underline;"> Materiales</span></p>
+<p>Instrumentos musicales<br />Cotidiáfonos<br />Recursos digitales<br />Material manipulativo</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775120302551-1hbq0aoi4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>🧠 Metodología</h3>\n<p><br />La presente situación de aprendizaje se fundamenta en un enfoque activo, competencial e inclusivo, en el que el alumnado se convierte en protagonista de su propio aprendizaje.</p>\n<p>Se combinan aportaciones de la neuroeducación y el constructivismo, favoreciendo experiencias significativas, motivadoras y contextualizadas.</p>\n<p>La propuesta integra contenidos musicales y matemáticos mediante una narrativa gamificada basada en una aventura pirata, que actúa como hilo conductor de las sesiones, favoreciendo la implicación emocional, la atención sostenida y la conexión entre aprendizajes.</p>\n<p> <br />🔹<span style=\"text-decoration: underline;\"> </span><strong>Enfoque metodológico</strong><br />Se promueve un aprendizaje activo y constructivo en el que el alumnado:</p>\n<p>Explora, experimenta y reflexiona<br />Relaciona conocimientos previos con nuevos aprendizajes<br />Resuelve retos contextualizados<br />🎵 La música se utiliza como herramienta para desarrollar:</p>\n<p>Memoria<br />Atención<br />Secuenciación<br />Razonamiento lógico<br /> <br />🔹<span style=\"text-decoration: underline;\"> </span><strong>Metodologías activas</strong><br />🎮 <span style=\"text-decoration: underline;\">Gamificación</span><br />La intervención se estructura en retos, recompensas, insignias y progresión dentro de una narrativa, aumentando la motivación y el compromiso.</p>\n<p>🎲<span style=\"text-decoration: underline;\"> Aprendizaje basado en el juego (ABJ)</span><br />Se utilizan dinámicas lúdicas que integran ritmo, movimiento y resolución de problemas.</p>\n<p>👥 <span style=\"text-decoration: underline;\">Aprendizaje cooperativo</span><br />El alumnado trabaja en grupos heterogéneos con roles asignados, favoreciendo la interdependencia positiva y la responsabilidad individual.</p>\n<p> <br />🔹 <span style=\"text-decoration: underline;\">Estrategias didácticas</span><br />Uso de preguntas clave para favorecer la reflexión<br />Repetición guiada para consolidar aprendizajes<br />Modelado progresivo (ejemplo → práctica guiada → práctica autónoma)<br />Uso de recursos digitales para fomentar la interacción<br /> <br />🔹 <strong>Organización</strong><br />👥 <span style=\"text-decoration: underline;\">Agrupamientos</span></p>\n<p>Trabajo individual<br />Pequeño grupo (cooperativo)<br />Gran grupo</p>\n<p><br />🏫<span style=\"text-decoration: underline;\"> Espacios</span></p>\n<p>Zona de trabajo cooperativo<br />Espacio individual<br />Zona de movimiento</p>\n<p><br />🧰<span style=\"text-decoration: underline;\"> Materiales</span></p>\n<p>Instrumentos musicales<br />Cotidiáfonos<br />Recursos digitales<br />Material manipulativo</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnh9cdo7-lxmx9z4bn</odePageId>
+  <odeParentPageId>page-mnh9cdnz-tu4o8ujhc</odeParentPageId>
+  <pageName>Vinculación con proyectos del centro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con proyectos del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con proyectos del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnh9cdo7-lxmx9z4bn</odePageId>
+      <odeBlockId>block-1775120464002-7oyfmlmvv</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnh9cdo7-lxmx9z4bn</odePageId>
+          <odeBlockId>block-1775120464002-7oyfmlmvv</odeBlockId>
+          <odeIdeviceId>idevice-1775120464001-jpudchj7e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>🏫 Vinculación con los proyectos y programas del centro</h3>
+<p><br />📖 <strong>Vinculación con el PLEI (Plan de Lectura, Escritura e Investigación)</strong><br />Esta situación de aprendizaje se vincula con el PLEI mediante el desarrollo de la comprensión y expresión oral y escrita en contextos significativos.</p>
+<p>El alumnado interpreta instrucciones, resuelve retos a partir de mensajes y pistas, y utiliza el lenguaje para comunicar ideas, registrar el proceso en el diario de a bordo y explicar sus producciones musicales y matemáticas.</p>
+<p>Asimismo, se fomenta el uso del lenguaje de forma clara, respetuosa e inclusiva, favoreciendo la competencia comunicativa en diferentes formatos.</p>
+<p> <br />🧩 <strong>Vinculación con el PAD (Programa de Atención a la Diversidad)</strong><br />La propuesta responde a los principios del PAD mediante la aplicación del Diseño Universal para el Aprendizaje (DUA) y el uso de metodologías activas.</p>
+<p>Se establecen agrupamientos cooperativos heterogéneos que favorecen la participación de todo el alumnado, así como la ayuda entre iguales y la inclusión.</p>
+<p>Las actividades permiten diferentes formas de acceso, participación y expresión (oral, corporal, musical y gráfica), adaptándose a los distintos ritmos y necesidades del alumnado, incluyendo aquellos con NEAE.</p>
+<p> <br />💻 <strong>Vinculación con el PDC (Plan Digital de Centro)</strong><br />La situación de aprendizaje integra el uso educativo de herramientas digitales como eXeLearning, Canva o recursos interactivos, favoreciendo el desarrollo de la competencia digital.</p>
+<p>El alumnado utiliza dispositivos para acceder a contenidos, resolver retos y elaborar productos como infografías o presentaciones, promoviendo un uso responsable, creativo y seguro de la tecnología.</p>
+<p>De este modo, se fomenta el trabajo colaborativo, la autonomía y la competencia digital en coherencia con el Plan Digital de Centro.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775120464001-jpudchj7e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>🏫 Vinculación con los proyectos y programas del centro</h3>\n<p><br />📖 <strong>Vinculación con el PLEI (Plan de Lectura, Escritura e Investigación)</strong><br />Esta situación de aprendizaje se vincula con el PLEI mediante el desarrollo de la comprensión y expresión oral y escrita en contextos significativos.</p>\n<p>El alumnado interpreta instrucciones, resuelve retos a partir de mensajes y pistas, y utiliza el lenguaje para comunicar ideas, registrar el proceso en el diario de a bordo y explicar sus producciones musicales y matemáticas.</p>\n<p>Asimismo, se fomenta el uso del lenguaje de forma clara, respetuosa e inclusiva, favoreciendo la competencia comunicativa en diferentes formatos.</p>\n<p> <br />🧩 <strong>Vinculación con el PAD (Programa de Atención a la Diversidad)</strong><br />La propuesta responde a los principios del PAD mediante la aplicación del Diseño Universal para el Aprendizaje (DUA) y el uso de metodologías activas.</p>\n<p>Se establecen agrupamientos cooperativos heterogéneos que favorecen la participación de todo el alumnado, así como la ayuda entre iguales y la inclusión.</p>\n<p>Las actividades permiten diferentes formas de acceso, participación y expresión (oral, corporal, musical y gráfica), adaptándose a los distintos ritmos y necesidades del alumnado, incluyendo aquellos con NEAE.</p>\n<p> <br />💻 <strong>Vinculación con el PDC (Plan Digital de Centro)</strong><br />La situación de aprendizaje integra el uso educativo de herramientas digitales como eXeLearning, Canva o recursos interactivos, favoreciendo el desarrollo de la competencia digital.</p>\n<p>El alumnado utiliza dispositivos para acceder a contenidos, resolver retos y elaborar productos como infografías o presentaciones, promoviendo un uso responsable, creativo y seguro de la tecnología.</p>\n<p>De este modo, se fomenta el trabajo colaborativo, la autonomía y la competencia digital en coherencia con el Plan Digital de Centro.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnh9cdo8-sed7xjbx3</odePageId>
+  <odeParentPageId>page-mnh9cdnz-tu4o8ujhc</odeParentPageId>
+  <pageName>Actividades complementarias</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnh9cdo8-sed7xjbx3</odePageId>
+      <odeBlockId>block-1775120565291-y6tmx9tga</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnh9cdo8-sed7xjbx3</odePageId>
+          <odeBlockId>block-1775120565291-y6tmx9tga</odeBlockId>
+          <odeIdeviceId>idevice-1775120565289-yk4me1kcf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>🎒 Actividades complementarias y extraescolares</h3>
+<p><br />Las actividades complementarias y extraescolares vinculadas a esta situación de aprendizaje se orientan a reforzar los contenidos musicales y matemáticos a través de experiencias prácticas, creativas y contextualizadas. Se aprovechan los recursos del entorno para acercar al alumnado a manifestaciones musicales reales, como el encuentro con músicos de la zona que utilizan cotidiáfonos (vieiras, caracolas u otros elementos naturales) en sus agrupaciones, favoreciendo la conexión con la cultura local y la exploración sonora.</p>
+<p>Asimismo, se contempla la realización de talleres de construcción de instrumentos, como la elaboración de flautas de pan con materiales sencillos, que permiten trabajar aspectos relacionados con la medida, la proporción y el sonido.</p>
+<p>Como actividad final, se propone la organización de un pequeño mercadillo solidario, en el que el alumnado podrá exponer y “vender” los cotidiáfonos elaborados. Esta actividad permite aplicar contenidos matemáticos relacionados con el cálculo, el uso del dinero y la resolución de problemas en un contexto real. Los beneficios obtenidos se destinarán a una ONG del entorno, fomentando valores de solidaridad, responsabilidad social y compromiso con la comunidad.</p>
+<p>Estas propuestas se complementan con audiciones, interpretación instrumental y pequeñas muestras musicales en el centro, donde el alumnado puede compartir sus producciones.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775120565289-yk4me1kcf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>🎒 Actividades complementarias y extraescolares</h3>\n<p><br />Las actividades complementarias y extraescolares vinculadas a esta situación de aprendizaje se orientan a reforzar los contenidos musicales y matemáticos a través de experiencias prácticas, creativas y contextualizadas. Se aprovechan los recursos del entorno para acercar al alumnado a manifestaciones musicales reales, como el encuentro con músicos de la zona que utilizan cotidiáfonos (vieiras, caracolas u otros elementos naturales) en sus agrupaciones, favoreciendo la conexión con la cultura local y la exploración sonora.</p>\n<p>Asimismo, se contempla la realización de talleres de construcción de instrumentos, como la elaboración de flautas de pan con materiales sencillos, que permiten trabajar aspectos relacionados con la medida, la proporción y el sonido.</p>\n<p>Como actividad final, se propone la organización de un pequeño mercadillo solidario, en el que el alumnado podrá exponer y “vender” los cotidiáfonos elaborados. Esta actividad permite aplicar contenidos matemáticos relacionados con el cálculo, el uso del dinero y la resolución de problemas en un contexto real. Los beneficios obtenidos se destinarán a una ONG del entorno, fomentando valores de solidaridad, responsabilidad social y compromiso con la comunidad.</p>\n<p>Estas propuestas se complementan con audiciones, interpretación instrumental y pequeñas muestras musicales en el centro, donde el alumnado puede compartir sus producciones.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775121244563-f4yfh55c8</odePageId>
+  <odeParentPageId>page-mnh9cdnz-tu4o8ujhc</odeParentPageId>
+  <pageName>Atribución y fichero descargable</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y fichero descargable</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775121244563-f4yfh55c8</odePageId>
+      <odeBlockId>block-1775121424398-4zndey35p</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775121244563-f4yfh55c8</odePageId>
+          <odeBlockId>block-1775121424398-4zndey35p</odeBlockId>
+          <odeIdeviceId>idevice-1775121424396-texqk0alk</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">El tesoro musical: una aventura entre música y matemáticas</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Una situación de aprendizaje gamificada en la que el alumnado, convertido en tripulación pirata, supera retos musicales y matemáticos para encontrar un tesoro. A través del trabajo cooperativo, la creatividad y la exploración, se promueve un aprendizaje activo, significativo e inclusivo.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Rosa Pérez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
